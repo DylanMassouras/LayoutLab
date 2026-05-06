@@ -1,0 +1,32 @@
+<Grid>
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition/>
+        <ColumnDefinition/>
+    </Grid.ColumnDefinitions>
+
+    <Grid.RowDefinitions>
+        <RowDefinition/>
+        <RowDefinition/>
+    </Grid.RowDefinitions>
+
+    <StackPanel Margin="10" Grid.Row="0" Grid.Column="0" Grid.RowSpan="2">
+        <Button Padding="25" Margin="2">Hello 1</Button>
+        <Button Padding="2" Margin="2">Hello 2</Button>
+        <Button Padding="-1" Margin="2">Hello 3</Button>
+        <Button Padding="10" Margin="2">Hello 4</Button>
+    </StackPanel>
+
+    <StackPanel Margin="10" Grid.Row="0" Grid.Column="1">
+        <Button Background="Aquamarine" Padding="25" Margin="2">Hello 1</Button>
+        <Button Padding="2" Background="Aquamarine" Margin="2">Hello 2</Button>
+        <Button Padding="-1" Background="Aquamarine" Margin="2">Hello 3</Button>
+        <Button Padding="10" Background="Aquamarine" Margin="2">Hello 4</Button>
+    </StackPanel>
+
+    <StackPanel Margin="10" Grid.Row="1" Grid.Column="1">
+        <Button Background="Cornsilk" Padding="25" Margin="2">Hello 1</Button>
+        <Button Padding="2" Background="Cornsilk" Margin="2">Hello 2</Button>
+        <Button Padding="-1" Background="Cornsilk" Margin="2">Hello 3</Button>
+        <Button Padding="10" Background="Cornsilk" Margin="2">Hello 4</Button>
+    </StackPanel>
+</Grid>

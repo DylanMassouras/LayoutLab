@@ -1,0 +1,9 @@
+<Button VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10">Button</Button>
+<Button VerticalAlignment="Center" HorizontalAlignment="Right" Margin="10,10,350,10">Button</Button>
+<Button VerticalAlignment="Center" HorizontalAlignment="Left" Margin="350,10,10,10">Button</Button>
+<Button VerticalAlignment="Top" HorizontalAlignment="Center" Margin="10,150,10,10">Button</Button>
+<Button VerticalAlignment="Top" HorizontalAlignment="Left" Margin="350,150,10,10">Button</Button>
+<Button VerticalAlignment="Top" HorizontalAlignment="Right" Margin="10,150,350,10">Button</Button>
+<Button VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="10,10,10,150">Button</Button>
+<Button VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="350 10 10 150">Button</Button>
+<Button VerticalAlignment="Bottom" HorizontalAlignment="Right" Margin="10,10,350,150">Button</Button>

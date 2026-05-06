@@ -1,0 +1,19 @@
+<Grid>
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition></ColumnDefinition>
+        <ColumnDefinition></ColumnDefinition>
+    </Grid.ColumnDefinitions>
+
+    <StackPanel>
+        <Button MinHeight="50">Button</Button>
+        <Button MinHeight="50">Button</Button>
+        <Button MinHeight="50">Button</Button>
+        <Button MinHeight="50">Button</Button>
+    </StackPanel>
+    <StackPanel Grid.Column="1" Orientation="Horizontal">
+        <Button MinWidth="50">Button</Button>
+        <Button MinWidth="50">Button</Button>
+        <Button MinWidth="50">Button</Button>
+        <Button MinWidth="50">Button</Button>
+    </StackPanel>
+</Grid>

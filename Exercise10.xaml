@@ -1,0 +1,12 @@
+<Grid.RowDefinitions>
+    <RowDefinition Height="2*"></RowDefinition>
+    <RowDefinition Height="2*"></RowDefinition>
+</Grid.RowDefinitions>
+<Grid.ColumnDefinitions>
+    <ColumnDefinition Width="2*"></ColumnDefinition>
+    <ColumnDefinition Width="2*"></ColumnDefinition>
+</Grid.ColumnDefinitions>
+<Button VerticalAlignment="Bottom" HorizontalAlignment="Right" Grid.Column="0" Grid.Row="0" Margin="10">Button</Button>
+<Button VerticalAlignment="Top" HorizontalAlignment="Right" Grid.Column="0" Grid.Row="1" Margin="10">Button</Button>
+<Button VerticalAlignment="Bottom" HorizontalAlignment="Left" Grid.Column="1" Grid.Row="0" Margin="10">Button</Button>
+<Button VerticalAlignment="Top" HorizontalAlignment="Left" Grid.Column="1" Grid.Row="1" Margin="10">Button</Button>
